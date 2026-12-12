@@ -1,0 +1,223 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "Package files excluding the manifest itself and transient caches",
+  "sha256": {
+    "README.md": "03d3eda9f05b583d83465f912bb212372a8a1e5d45c8df7eaa58f99a5e5cc526",
+    "claim_to_code.json": "5db398c2375a1e10da4ed58fb564ff55534842b8d43490719ec7c23155d4a1d8",
+    "code/.dockerignore": "4c16a105fee2dec03e085b6317319c1150bbbca5248c8af90de6c49d6bcfd0aa",
+    "code/.pre-commit-config.yaml": "30798546f5ef645f4f7aaa4c52b43e10b12455d635bef3970587361fbfecd2b4",
+    "code/Dockerfile": "d8bac27f370b71736d115816e982543d2b122a536208998f6ab49f627aff5b2b",
+    "code/acquisition.py": "0f79aafbb65bc85fee311fae9bd895f4c89b6d265421ab1774d0d749331324b9",
+    "code/agreement.py": "e086dfa1291414c09e7c555ca5087bf7d493b452ee58fd47b70b533891074ef5",
+    "code/alignment.py": "acfa97c75f25de41ab9a5ee83725c0885acf278e874904c57807a01e44ab05ab",
+    "code/allocation.py": "409f1a9402dc65b7b6b6caa2e1b24929ece2a8c1b54c6b32043725591da0e301",
+    "code/attribution.py": "814288275472df79369dfe72b43c4f3077e146918e32adac43d9f8df527ff09e",
+    "code/audit.py": "fecf9f86cea12ea68249612a7e5c7b3d9bcf8485deaa41d2090eb2993000ec10",
+    "code/cohorts.yaml": "63d421803bc49fa0523676f431bcb5cf12d6e627ba1a0e810aaa7a4116b86f22",
+    "code/comparators.py": "d2385076638d07932eb0832fa5be81e4b538518e76ce66dda2a5bd10851e4d72",
+    "code/consistency.py": "edc55618835ffcc39744ad5d1bd4bf351d6a3c0afff2f8b42d249d7442651046",
+    "code/disclosure.py": "2aad5bca0fb5b21b12e5d3f9718cf576ef1bdec587100d1ffa5369ece0d648cd",
+    "code/duplex.py": "901b450e8e8df952b79324d92b41f0be571aeeb569259e10c192f63946a6ce6a",
+    "code/encounter.py": "76705f49f674fbfc529ba73d841cd461b466d54cdd69e45e16a1dbfb040edd0f",
+    "code/evidence.py": "5a8e3fc09eae5cea0b9893bfdb5318a7e3560f2fcf30adab670084462cd4aa3c",
+    "code/experiment.py": "78fea64c11605a2e2751b68c96428b79b2d8581629baaafadbffd63a1b99c7e6",
+    "code/figures.py": "65201b3edba4179b528046e4bfec750f3c60f765da1e6d6c129995b9b6479aa7",
+    "code/fit.py": "a1a4fdb5689ab1a0bd17810ada1808aab579a73ec3a3403fe72779c82eb19434",
+    "code/flow.py": "77d2dae3b08e8d6f0ef9fee73af8fbee8443eb934829e390ce8283a2670c9aa9",
+    "code/followup.py": "9cbdcf4f0629bd97518c45f2907d3238658055bf85f05c7bca6dcd82b5319d0b",
+    "code/intake.py": "84838cfa9fb8c4e7dba206e59e7e58a8f67623bfe1255dba94cbc3d232229ffe",
+    "code/laboratory.py": "e21b18c11d496eb8a827bbde2f1759e6fabfc667628e74f57705398c4f17809c",
+    "code/laboratory.yaml": "8c5622acd4f43c267936c439174f967518883194c540c6ed01e6722d6654c4b6",
+    "code/partition.py": "f0a7bfeb1874e92e2f0c3e02a6f824f52ee88bd3e91b82ef382244bdbe167cb5",
+    "code/protocol.py": "ec1b89bf77eeb1e8f6210bb855dc2af3e89f003528735544aa14e2561027ca03",
+    "code/pyproject.toml": "0d4045f66cc4caf77df43e4f50234e51b11a3d630ea538a226224fa3be6efa97",
+    "code/readers.py": "671806c86d07480a16831d3dd670ef49221b419848e0ea214ee7081d64c080ef",
+    "code/reconcile.py": "2c102dfb767eb295cbe5a937bc4c05b6b491b681f5f984cee8df67cd1702372d",
+    "code/record_review.py": "b78ddc4660a860fb52dee2f481a110e2a4c98ab611b54e7578fa92ecaea2f91c",
+    "code/registers.py": "2d0e4d88eb331d992301ff6eccc0e5600f18295731ee4a1062a420e5ce6fd4c8",
+    "code/requirements.txt": "eb0e1088389fb498812b3485475121092b4cc60d6d82b71d3cfd2266e37fdeb5",
+    "code/review.py": "a98146b1ae5c9d96a764317a5435a903e5ee92ad5a4bf2a4d1b4f519ab8f161d",
+    "code/sensitivity.py": "dde533135f5b6a715a537506968ecf47cbbd381e8b72fc5e90b8d95ba13e09ba",
+    "code/topology.py": "212ccbec57d427ef7e9c10e200de83b5358c2b3e8e05d19dd91004060070a571",
+    "dataset_urls.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "study.json": "74b6bf90fffc212c649072a27649864a348b4946edc89049fdb5fdf3ea848a27",
+    "verification_report.json": "ac5d6b1825de944d51e5abf71a5f82f8d06a450f91cadee45d7f48b92afa09b2"
+  },
+  "analysis": {
+    "source": {
+      "acquisition.py": {
+        "digest": "0f79aafbb65bc85fee311fae9bd895f4c89b6d265421ab1774d0d749331324b9",
+        "size": 2839,
+        "content_lines": 59,
+        "definitions": 6
+      },
+      "agreement.py": {
+        "digest": "e086dfa1291414c09e7c555ca5087bf7d493b452ee58fd47b70b533891074ef5",
+        "size": 8432,
+        "content_lines": 197,
+        "definitions": 15
+      },
+      "alignment.py": {
+        "digest": "acfa97c75f25de41ab9a5ee83725c0885acf278e874904c57807a01e44ab05ab",
+        "size": 9957,
+        "content_lines": 197,
+        "definitions": 7
+      },
+      "allocation.py": {
+        "digest": "409f1a9402dc65b7b6b6caa2e1b24929ece2a8c1b54c6b32043725591da0e301",
+        "size": 6536,
+        "content_lines": 135,
+        "definitions": 10
+      },
+      "attribution.py": {
+        "digest": "814288275472df79369dfe72b43c4f3077e146918e32adac43d9f8df527ff09e",
+        "size": 4237,
+        "content_lines": 94,
+        "definitions": 4
+      },
+      "audit.py": {
+        "digest": "fecf9f86cea12ea68249612a7e5c7b3d9bcf8485deaa41d2090eb2993000ec10",
+        "size": 5818,
+        "content_lines": 141,
+        "definitions": 11
+      },
+      "comparators.py": {
+        "digest": "d2385076638d07932eb0832fa5be81e4b538518e76ce66dda2a5bd10851e4d72",
+        "size": 5294,
+        "content_lines": 112,
+        "definitions": 9
+      },
+      "consistency.py": {
+        "digest": "edc55618835ffcc39744ad5d1bd4bf351d6a3c0afff2f8b42d249d7442651046",
+        "size": 5026,
+        "content_lines": 112,
+        "definitions": 5
+      },
+      "disclosure.py": {
+        "digest": "2aad5bca0fb5b21b12e5d3f9718cf576ef1bdec587100d1ffa5369ece0d648cd",
+        "size": 8335,
+        "content_lines": 171,
+        "definitions": 15
+      },
+      "duplex.py": {
+        "digest": "901b450e8e8df952b79324d92b41f0be571aeeb569259e10c192f63946a6ce6a",
+        "size": 8658,
+        "content_lines": 217,
+        "definitions": 26
+      },
+      "encounter.py": {
+        "digest": "76705f49f674fbfc529ba73d841cd461b466d54cdd69e45e16a1dbfb040edd0f",
+        "size": 8964,
+        "content_lines": 232,
+        "definitions": 20
+      },
+      "evidence.py": {
+        "digest": "5a8e3fc09eae5cea0b9893bfdb5318a7e3560f2fcf30adab670084462cd4aa3c",
+        "size": 9822,
+        "content_lines": 233,
+        "definitions": 29
+      },
+      "experiment.py": {
+        "digest": "78fea64c11605a2e2751b68c96428b79b2d8581629baaafadbffd63a1b99c7e6",
+        "size": 8288,
+        "content_lines": 180,
+        "definitions": 12
+      },
+      "figures.py": {
+        "digest": "65201b3edba4179b528046e4bfec750f3c60f765da1e6d6c129995b9b6479aa7",
+        "size": 8696,
+        "content_lines": 201,
+        "definitions": 9
+      },
+      "fit.py": {
+        "digest": "a1a4fdb5689ab1a0bd17810ada1808aab579a73ec3a3403fe72779c82eb19434",
+        "size": 6720,
+        "content_lines": 161,
+        "definitions": 15
+      },
+      "flow.py": {
+        "digest": "77d2dae3b08e8d6f0ef9fee73af8fbee8443eb934829e390ce8283a2670c9aa9",
+        "size": 6370,
+        "content_lines": 154,
+        "definitions": 18
+      },
+      "followup.py": {
+        "digest": "9cbdcf4f0629bd97518c45f2907d3238658055bf85f05c7bca6dcd82b5319d0b",
+        "size": 8244,
+        "content_lines": 194,
+        "definitions": 14
+      },
+      "intake.py": {
+        "digest": "84838cfa9fb8c4e7dba206e59e7e58a8f67623bfe1255dba94cbc3d232229ffe",
+        "size": 7127,
+        "content_lines": 153,
+        "definitions": 9
+      },
+      "laboratory.py": {
+        "digest": "e21b18c11d496eb8a827bbde2f1759e6fabfc667628e74f57705398c4f17809c",
+        "size": 5936,
+        "content_lines": 137,
+        "definitions": 5
+      },
+      "partition.py": {
+        "digest": "f0a7bfeb1874e92e2f0c3e02a6f824f52ee88bd3e91b82ef382244bdbe167cb5",
+        "size": 6206,
+        "content_lines": 148,
+        "definitions": 13
+      },
+      "protocol.py": {
+        "digest": "ec1b89bf77eeb1e8f6210bb855dc2af3e89f003528735544aa14e2561027ca03",
+        "size": 2383,
+        "content_lines": 68,
+        "definitions": 4
+      },
+      "readers.py": {
+        "digest": "671806c86d07480a16831d3dd670ef49221b419848e0ea214ee7081d64c080ef",
+        "size": 7147,
+        "content_lines": 161,
+        "definitions": 12
+      },
+      "reconcile.py": {
+        "digest": "2c102dfb767eb295cbe5a937bc4c05b6b491b681f5f984cee8df67cd1702372d",
+        "size": 2931,
+        "content_lines": 67,
+        "definitions": 3
+      },
+      "record_review.py": {
+        "digest": "b78ddc4660a860fb52dee2f481a110e2a4c98ab611b54e7578fa92ecaea2f91c",
+        "size": 3322,
+        "content_lines": 82,
+        "definitions": 3
+      },
+      "registers.py": {
+        "digest": "2d0e4d88eb331d992301ff6eccc0e5600f18295731ee4a1062a420e5ce6fd4c8",
+        "size": 12218,
+        "content_lines": 312,
+        "definitions": 20
+      },
+      "review.py": {
+        "digest": "a98146b1ae5c9d96a764317a5435a903e5ee92ad5a4bf2a4d1b4f519ab8f161d",
+        "size": 12516,
+        "content_lines": 290,
+        "definitions": 22
+      },
+      "sensitivity.py": {
+        "digest": "dde533135f5b6a715a537506968ecf47cbbd381e8b72fc5e90b8d95ba13e09ba",
+        "size": 5651,
+        "content_lines": 130,
+        "definitions": 6
+      },
+      "topology.py": {
+        "digest": "212ccbec57d427ef7e9c10e200de83b5358c2b3e8e05d19dd91004060070a571",
+        "size": 8558,
+        "content_lines": 198,
+        "definitions": 17
+      }
+    },
+    "counts": {
+      "analysis": 4536
+    },
+    "total": 4536,
+    "claims": 36
+  }
+}

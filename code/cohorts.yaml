@@ -1,0 +1,30 @@
+development:
+  source: "Section 4.2, Table 1 and Section 4.8"
+  reported: {limbs: 11486, patients: 9742, involved: 2113, missing_links: 782}
+development_screening:
+  source: "Section 4.2"
+  reported: {screened: 14903, prior_operation: 1204, acute_dvt: 612, nonvenous: 1043, incomplete_calf: 558, eligible: 11486}
+development_ceap:
+  source: "Section 4.2"
+  reported: {C4a: 1905, C4b: 2213, C5: 4072, C6: 3296}
+external:
+  source: "Section 4.2 and Table 1"
+  reported: {limbs: 2147, patients: 1806, involved: 455}
+temporal:
+  source: "Table 1"
+  reported: {limbs: 1873, involved: 348}
+silent:
+  source: "Table 3, scored limbs"
+  reported: {limbs: 1142, involved: 214}
+silent_A:
+  source: "Table 3"
+  reported: {limbs: 468, involved: 86}
+silent_C:
+  source: "Table 3"
+  reported: {limbs: 402, involved: 74}
+silent_F:
+  source: "Table 3"
+  reported: {limbs: 272, involved: 54}
+silent_register:
+  source: "Sections 2.4 and 4.6, eligible and scored studies"
+  reported: {eligible: 1268, scored: 1142, involved: 214}

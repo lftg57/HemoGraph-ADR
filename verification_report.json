@@ -1,0 +1,37 @@
+{
+  "status": "PARTIALLY_VERIFIED",
+  "scope": "Current source distribution. No patient records or clinical performance estimates included.",
+  "review": {
+    "source_mapping": {
+      "status": "PASS",
+      "linked": 34,
+      "unavailable": 2
+    },
+    "module_imports": "PASS",
+    "command_parsing": "PASS",
+    "identifier_field_rejection": "PASS",
+    "published_count_arithmetic": "PASS",
+    "ruff": "PASS",
+    "black": "PASS",
+    "isort": "PASS",
+    "mypy_strict": "PASS"
+  },
+  "limits": [
+    {
+      "status": "BLOCKED",
+      "item": "Archive review, training, state recovery and clinical evaluation on the six laboratory cohorts",
+      "reason": "Restricted patient-level data unavailable."
+    },
+    {
+      "status": "BLOCKED",
+      "item": "Exact implementation comparison",
+      "reason": "Official schema, training supplement and weights unavailable."
+    },
+    {
+      "status": "NOT_RUN",
+      "item": "Container build"
+    }
+  ],
+  "source_lines": 4536,
+  "count_method": "Python lines containing a name, number or string token."
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Mapping the perforator network of venous leg ulcers across six vascular laboratories",
+  "source_sha256": "e5c79fd0fa60d8b618b98cac2702a707ce041349407c03cd2241a5591b3ed62b",
+  "domain": "Duplex ultrasonography and relational learning, sections 4.3–4.5",
+  "venue": "Unspecified on title page",
+  "supplement": "Supplementary Note 1 and Tables 6, 7 and 10 were unavailable.",
+  "compute": "Unreported. Local engineering choice is PyTorch on CPU. No defensible estimate of original training cost.",
+  "archive": "Section 4.2 and page 27. Restricted records. No redistributable patient labels or verified public dataset.",
+  "training": "Figure 1 and section 4.5 specify six environments and four rounds. Supplementary tables 6, 7 and 10 and Note 1 unavailable. All choices beyond explicit manuscript constraints are engineering defaults."
+}

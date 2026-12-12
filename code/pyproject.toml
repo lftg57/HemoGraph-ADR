@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 100
+[tool.black]
+line-length = 100
+[tool.isort]
+profile = "black"
+line_length = 100
+[tool.mypy]
+strict = true
+ignore_missing_imports = true

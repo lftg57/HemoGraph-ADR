@@ -1,0 +1,464 @@
+{
+  "title": "Mapping the perforator network of venous leg ulcers across six vascular laboratories",
+  "scope": "PASS indicates a checked source-to-symbol mapping only. Every implementation detail not explicit in the cited text is an engineering choice. No numbered equations or algorithm boxes in supplied main text.",
+  "claims": [
+    {
+      "id": 1,
+      "source": "4.2 pp20–21",
+      "claim": "Screen prior intervention, acute thrombosis, nonvenous ulcer and incomplete calf mapping.",
+      "symbols": [
+        "partition.screening",
+        "partition.exclusions",
+        "partition.Case.parse"
+      ],
+      "notes": "Overlaps counted in listed order. Exclusion fields optional for prefiltered records.",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "source": "4.2 p21 and Table 2",
+      "claim": "A–E development, F external, A–E 2024 temporal, disjoint patients and development out-of-fold estimates.",
+      "symbols": [
+        "partition.Case.check_period",
+        "partition.validate",
+        "partition.folds",
+        "experiment.crossfit",
+        "allocation.allocation_review",
+        "allocation.fold_plan"
+      ],
+      "notes": "Stratified grouped folds. Reserve all of 2024 despite overlapping archive dates. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "source": "4.2 p22",
+      "claim": "Encounter bounds through signing, midnight splitting and date-only exposure exclusion.",
+      "symbols": [
+        "encounter.Visit.days",
+        "encounter.Entry.classify",
+        "encounter.linkage",
+        "registers.visits"
+      ],
+      "notes": "Input timestamps use one local clock. Only aggregate linkage counts exported.",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "source": "4.3 pp22–23 and Table 1",
+      "claim": "Reflux at least 500 ms, diameter at least 3.5 mm in ulcer territory. Two agreeing readers and maximum grade.",
+      "symbols": [
+        "duplex.Segment.criterion",
+        "duplex.Reference.parse",
+        "duplex.collapse",
+        "registers.adjudication",
+        "readers.cohen",
+        "agreement.reference_review",
+        "agreement.CrossTable"
+      ],
+      "notes": "Independent adjudicated grades required. Optional votes enforce binary majority per zone. Anatomy criterion alone never assigns labels. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "source": "4.4 p23 and Fig 1a",
+      "claim": "15 node groups, five directional relation classes, variable graph size and reverse reflux messages.",
+      "symbols": [
+        "duplex.Group",
+        "duplex.Relation",
+        "duplex.Link.parse",
+        "flow.Exchange.messages",
+        "attribution.graph_profile",
+        "figures.network",
+        "topology.topology_summary",
+        "alignment.verify_messages"
+      ],
+      "notes": "Group taxonomy and allowed endpoints reconstructed. Input supplies typed links. No fixed 31-node or 46-link padding. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "source": "4.8 p27",
+      "claim": "Preserve missing measurements and inspect complete links separately.",
+      "symbols": [
+        "flow.features",
+        "flow.pack",
+        "duplex.Anatomy.complete",
+        "experiment.strata",
+        "disclosure.intake_report",
+        "record_review.review_archive",
+        "alignment.alignment"
+      ],
+      "notes": "Explicit nulls and flags required. An absent link cannot be distinguished without an unobserved edge record. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "source": "4.5 p24",
+      "claim": "Four shared-across-environment relational rounds and group grades zero through three.",
+      "symbols": [
+        "flow.HemoGraph.states",
+        "flow.HemoGraph.forward",
+        "flow.OrderedHead",
+        "flow.probabilities"
+      ],
+      "notes": "Layer-specific matrices, mean pooling, GRU, layer normalization, decreasing cumulative logits and five zone heads are design choices.",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "source": "4.5 and Fig 1b",
+      "claim": "Six environments per batch vary coverage, probe, gain, reporting, timing, reflux noise and prevalence.",
+      "symbols": [
+        "acquisition.Conditions.sample",
+        "acquisition.perturb",
+        "acquisition.environments"
+      ],
+      "notes": "Uniform nuisance draws, Gaussian errors, missingness and label-based risk weights are proxies. Raw ultrasound is unavailable.",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "source": "4.5 and 4.8",
+      "claim": "Minimize worst acquisition risk without explicit invariance penalty.",
+      "symbols": [
+        "acquisition.ordinal_loss",
+        "acquisition.objective",
+        "fit.Training.epoch",
+        "alignment.verify_update",
+        "alignment.direct_risk"
+      ],
+      "notes": "Mean cumulative binary cross entropy per limb, weighted mean per environment, maximum across six. Exact loss unspecified. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "source": "4.8 and Supplementary Table 7 reference",
+      "claim": "Training settings and optimizer.",
+      "symbols": [
+        "protocol.Settings",
+        "fit.Training",
+        "fit.Training.store",
+        "fit.Training.recover"
+      ],
+      "notes": "AdamW, FP32, clipping, constant rate, seed, epoch count and all YAML fields are engineering defaults.",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "source": "4.5 and Table 6",
+      "claim": "One local calibration parameter per site, no target test refit.",
+      "symbols": [
+        "experiment.local_parameters",
+        "evidence.scale_parameter",
+        "experiment.trial"
+      ],
+      "notes": "Positive logit multiplier fitted on disjoint calibration rows. Sites without such rows remain unscaled. Monotone scaling cannot explain reported within-F AUROC change.",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "source": "4.6 p25 and Table 4",
+      "claim": "Any zone strictly above 0.32, count 0.28–0.36 band and correct zone matches.",
+      "symbols": [
+        "evidence.operating",
+        "experiment.zone_metrics",
+        "review.Logged.alerts",
+        "review.safety"
+      ],
+      "notes": "Inclusive abstention band counted separately without removing cases from the fixed-threshold analysis.",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "source": "4.4 p23",
+      "claim": "External AUROC at least 0.80, lower bound above 0.75, burden below 40, slope 0.85–1.15 and matched PPV above 0.40.",
+      "symbols": [
+        "evidence.criteria",
+        "experiment.evaluate"
+      ],
+      "notes": "Requires both external and silent evaluation rows.",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "source": "4.8 p27, Table 2 and Fig 2",
+      "claim": "AUROC with 2000 patient-clustered resamples and differences in percentage points.",
+      "symbols": [
+        "evidence.auc",
+        "evidence.ClusterPlan.quantify",
+        "evidence.ClusterPlan.change",
+        "figures.discrimination",
+        "consistency.concordance"
+      ],
+      "notes": "Midranks, percentile intervals and skipped single-class draws with usable counts. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "source": "4.8 and Table 4",
+      "claim": "Sensitivity, specificity, predictive values, prevalence and threshold-weighted decision benefit.",
+      "symbols": [
+        "evidence.Confusion.rates",
+        "evidence.Confusion.benefit",
+        "evidence.decision_curve",
+        "consistency.verify_summary"
+      ],
+      "notes": "Benefit equals TP divided by N minus FP divided by N times threshold odds. Undefined denominators produce null. Additional review procedures are engineering checks.",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "source": "2.3, Table 3 and Fig 4",
+      "claim": "Calibration slope, intercept, calibration in the large, ECE and observed frequencies.",
+      "symbols": [
+        "evidence.calibration",
+        "evidence.reliability",
+        "figures.calibration_failures"
+      ],
+      "notes": "Equal-width bins, logit regression, separate offset and capped endpoint logits.",
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "source": "2.1 and Table 1",
+      "claim": "Clinical summaries by cohort, region, laboratory and severity.",
+      "symbols": [
+        "encounter.baseline_table",
+        "encounter.characteristics"
+      ],
+      "notes": "Rows joined on anonymous integer keys. Unknown therapies excluded from drug fraction.",
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "source": "2.2 p4",
+      "claim": "Report omissions and management review with third surgeon on disagreement.",
+      "symbols": [
+        "encounter.documentation",
+        "encounter.Documentation"
+      ],
+      "notes": "Separate denominators for all involved and documented positives.",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "source": "2.3 p5 and Supplementary Tables 12–13 references",
+      "claim": "Age 75 and above, phototype V–VI, diabetes, prior ulcer, CEAP, complete links and coverage strata.",
+      "symbols": [
+        "encounter.Baseline.subgroups",
+        "registers.clinical_subsets",
+        "experiment.results"
+      ],
+      "notes": "Coverage quarters are engineering bins.",
+      "status": "PASS"
+    },
+    {
+      "id": 20,
+      "source": "Table 2 p11",
+      "claim": "Report transformer, gradient boosting, logistic rule and prior consensus.",
+      "symbols": [
+        "comparators.ReportEncoder",
+        "comparators.comparison",
+        "comparators.rule",
+        "comparators.tabulate"
+      ],
+      "notes": "Tokenized reports, train-from-scratch transformer, histogram boosting and maximum reflux and diameter. Original clinical language weights unavailable.",
+      "status": "PASS"
+    },
+    {
+      "id": 21,
+      "source": "Table 6 p13",
+      "claim": "Full, no randomisation, pooled, undirected, binary, no zone measurements, no calibration transfer, raw labels and features only.",
+      "symbols": [
+        "protocol.Variant",
+        "flow.HemoGraph",
+        "flow.Exchange",
+        "flow.pack",
+        "acquisition.environments",
+        "experiment.trial"
+      ],
+      "notes": "Pooled arm uses global features with learned zone identities. Undirected arm merges inward and outward relations. Preliminary labels never substituted with final ones.",
+      "status": "PASS"
+    },
+    {
+      "id": 22,
+      "source": "2.4, 4.6 and Table 3",
+      "claim": "Silent window March–September 2026, sites A C F, coverage from eligible register, burden and sign-off latency.",
+      "symbols": [
+        "review.Logged",
+        "review.silent",
+        "review.burden",
+        "registers.log"
+      ],
+      "notes": "Eligible register must include unscored studies. Operational and clinical exclusions are separate.",
+      "status": "PASS"
+    },
+    {
+      "id": 23,
+      "source": "Fig 3 p10",
+      "claim": "Weekly burden and latency summaries.",
+      "symbols": [
+        "review.window",
+        "review.silent",
+        "figures.operations"
+      ],
+      "notes": "Weeks anchored to March 1. Median and 95th percentile shown by week.",
+      "status": "PASS"
+    },
+    {
+      "id": 24,
+      "source": "2.5 and Table 4",
+      "claim": "Five-week extension, acknowledgement and changes, response time and individual actions.",
+      "symbols": [
+        "review.Extension",
+        "review.extension",
+        "registers.open_study"
+      ],
+      "notes": "One record per scored limb at A supplied separately. Actions can overlap.",
+      "status": "PASS"
+    },
+    {
+      "id": 25,
+      "source": "2.6 and Fig 4b",
+      "claim": "Review boundary, timing and field misses, delayed intervention, delayed healing and repeat scans.",
+      "symbols": [
+        "review.Miss",
+        "review.safety"
+      ],
+      "notes": "Unreviewed misses remain explicit. No individual records exported.",
+      "status": "PASS"
+    },
+    {
+      "id": 26,
+      "source": "4.6 p26",
+      "claim": "Retrospective review of consecutive sensitivity and drift criteria.",
+      "symbols": [
+        "review.drift_audit",
+        "evidence.stability"
+      ],
+      "notes": "Any of four features, baseline-relative discrimination drop, quantile bins and half-count smoothing. No operational actions.",
+      "status": "PASS"
+    },
+    {
+      "id": 27,
+      "source": "2.8 and 4.2",
+      "claim": "Twelve-month recurrence after epithelialisation, prioritized wound, duplex and operation records.",
+      "symbols": [
+        "followup.anniversary",
+        "followup.ascertain",
+        "followup.contrasts",
+        "duplex.Anatomy.short_paths"
+      ],
+      "notes": "Calendar-year follow-up. Direct path indicator supplied separately because anatomical distance cutoffs are unavailable.",
+      "status": "PASS"
+    },
+    {
+      "id": 28,
+      "source": "2.8 and 4.8",
+      "claim": "Adjusted Cox hazard ratio and scaled Schoenfeld checks.",
+      "symbols": [
+        "followup.LimbOutcome.adjustment",
+        "followup.adjusted",
+        "followup.residual_trend"
+      ],
+      "notes": "Breslow ties, C4a reference, Wald intervals and log-time residual trend.",
+      "status": "PASS"
+    },
+    {
+      "id": 29,
+      "source": "2.9, 4.7 and Table 5",
+      "claim": "Twelve readers, balanced 240 cases, crossed conditions, two-week washout, Fleiss kappa, time and paired gain.",
+      "symbols": [
+        "readers.panel",
+        "readers.fleiss",
+        "readers.reading_summary"
+      ],
+      "notes": "Diagram and optional model arm are separate. Mean reader probability, territory kappa and paired signed ranks.",
+      "status": "PASS"
+    },
+    {
+      "id": 30,
+      "source": "2.10 p8",
+      "claim": "Cost per additional detection and conditional recurrence scenario.",
+      "symbols": [
+        "review.Costs.account",
+        "registers.economic"
+      ],
+      "notes": "Costs and hypothetical treatment effectiveness supplied by analyst. No causal estimate.",
+      "status": "PASS"
+    },
+    {
+      "id": 31,
+      "source": "4.5 and Supplementary Table 10 reference",
+      "claim": "Test error across mapping and acquisition perturbations.",
+      "symbols": [
+        "sensitivity.thin",
+        "sensitivity.gradient_study",
+        "sensitivity.matched_stress"
+      ],
+      "notes": "Analyst-supplied grid, matched random draws, uncalibrated holdout scores.",
+      "status": "PASS"
+    },
+    {
+      "id": 32,
+      "source": "4.8 p27",
+      "claim": "Additive attribution.",
+      "symbols": [
+        "attribution.integrated",
+        "attribution.attribution_table"
+      ],
+      "notes": "Midpoint integrated gradients with zero measurement baseline, anatomy and masks held fixed.",
+      "status": "PASS"
+    },
+    {
+      "id": 33,
+      "source": "4.5 and Supplementary Note 1 reference",
+      "claim": "Original proofs, exact admissible path definition, perturbation distributions, hyperparameters and complete graph construction rules.",
+      "symbols": [],
+      "notes": "Supplementary note and tables unavailable.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": 34,
+      "source": "Data availability p27",
+      "claim": "Patient-level results, trained weights and numerical clinical replication.",
+      "symbols": [],
+      "notes": "Restricted inputs and official artifacts unavailable.",
+      "status": "BLOCKED"
+    },
+    {
+      "id": 35,
+      "source": "Sections 4.2–4.4 and page 27",
+      "claim": "Join de-identified limb examinations, duplex measurements, directed links and independent graded reviews.",
+      "symbols": [
+        "intake.load_cases",
+        "intake.export_cases",
+        "intake.anatomy",
+        "intake.reference"
+      ],
+      "status": "PASS",
+      "notes": "Local CSV adapter only. Official export schema and raw data remain unavailable."
+    },
+    {
+      "id": 36,
+      "source": "Sections 4.2, 4.6 and 4.8, Tables 1 and 3",
+      "claim": "Separate screened, eligible, included and scored denominators. Compare patient, limb, CEAP and involvement totals.",
+      "symbols": [
+        "reconcile.observed",
+        "reconcile.reconciliation"
+      ],
+      "status": "PASS",
+      "notes": "Reported counts in code/cohorts.yaml are audit references only. Section 4.8 missing links assigned to development for comparison."
+    }
+  ],
+  "conflicts": [
+    "2.2 gives 21.3% of involved limbs. 371 divided by 2113 is 17.6%, whereas division by 1742 gives 21.3%.",
+    "2.1 and Table 1 report different age, BMI and diabetes summaries.",
+    "The Table 2 external increment in percentage points differs from subtracting the displayed consensus AUROC from the full AUROC.",
+    "2.3 and Table 6 differ on undirected development change. Table 6 external transfer ablation changes AUROC despite a monotone single-site scaling choice here.",
+    "2.4 gives 0.944 and Table 3 gives 0.940 for overall slope. Intervals, burden and site coverage columns are inconsistent. Section 4.6 and 2.4 assign different reasons to 126 missing studies.",
+    "Figure 3 shows weekly operations despite the mapping stress reference in section 4.5.",
+    "Table 1 diameter threshold conflicts with clinically adjudicated misses below 3.5 mm in section 2.6.",
+    "Table 5 shows model alone where section 4.7 describes diagram assistance. Confidence in section 2.9 and agreement in the table are separate variables."
+  ]
+}
